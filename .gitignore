@@ -1,0 +1,32 @@
+# Python virtual environments
+venv/
+*.env
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Zipped archives (like the ones in your screenshot)
+*.zip
+
+# Reports and Presentations
+*.pptx
+*.pdf
+*.docx
+
+# Image files (if they are part of your dataset)
+# If your dataset is large, add its folder name here
+# Example: HealthyOrDiseased/
+# Example: OrangeVsNotOrange1/
+
+# Specific files from your project
+pexels-pixabay-206959.jpg
+updated.pdf
+updateddsssssssssssssss.docx
+21MIA1050 REPORT.pdf
+FINAL REPORT ppt.pptx
+LITERATURE 1.docx
+LITERATURE REVIEW REFERENCE.docx
+MINI PROJECT ABSTRACT.docx
+SUJITH RAAM ProjectReport .docx
+OrangeInspectorApp/
